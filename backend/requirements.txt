@@ -1,0 +1,11 @@
+Django==6.1.1
+djangorestframework==3.18.1
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+django-environ==0.14.0
+Pillow==12.3.0
+psycopg[binary]==3.3.6
+requests>=2.32,<3
+cryptography>=44
+gunicorn>=23
+# Optional (only when REDIS_URL is set): redis>=5
